@@ -1,0 +1,57 @@
+<<<<<<< HEAD
+:root{
+  --accent: #007acc;
+  --muted: #6b7280;
+}
+
+body {
+  font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  margin: 0;
+  background: #fafafa;
+  color: #111827;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3 {
+  margin: 0 0 1rem 0;
+}
+
+/* Hero */
+.hero {
+  padding: 4rem 1rem;
+  background: linear-gradient(180deg, rgba(0,122,204,0.06), transparent);
+}
+
+/* Content */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+/* Footer */
+footer {
+  padding: 2rem 0;
+  text-align: center;
+  color: var(--muted);
+}
+
+/* Small helpers */
+img { display:block; max-width:100%; }
+
+@media (max-width: 600px){
+  .hero { padding: 3rem 1rem; }
+}
+
+=======
+body {
+    font-family: Arial, sans-serif;
+    margin: 2rem;
+    background: #fafafa;
+    color: #222;
+}
+h1 {
+    color: #007acc;
+}
+>>>>>>> 7068be6a (Boilerplate and React setup)

@@ -1,0 +1,41 @@
+{
+  "name": "ritsu-web",
+  "version": "1.0.0",
+  "description": "A rhythm game stats tracker on web.",
+<<<<<<< HEAD
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "parcel index.html",
+    "build": "parcel build index.html"
+=======
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+>>>>>>> 7068be6a (Boilerplate and React setup)
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kentpz727/ritsu-web.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/kentpz727/ritsu-web/issues"
+  },
+  "homepage": "https://github.com/kentpz727/ritsu-web#readme",
+  "dependencies": {
+<<<<<<< HEAD
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@mui/icons-material": "^9.3.1",
+    "@mui/material": "^9.3.1",
+=======
+>>>>>>> 7068be6a (Boilerplate and React setup)
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  }
+}
